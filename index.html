@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a la Programación con Python</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Pyodide Hook for Future Modules -->
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.25.0/full/pyodide.js"></script>
+</head>
+<body>
+    <!-- Premium Branding Header -->
+    <header class="branding">
+        <div class="brand-left">INFORMATICA (CO)</div>
+        <div class="brand-right">Prof. Ismael Sena</div>
+    </header>
+
+    <!-- Global Progress Bar -->
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <!-- Modular Slide Container -->
+    <main id="presentation">
+        <!-- The PresentationRenderer will inject slide DOM elements here -->
+    </main>
+
+    <!-- Navigation Controls -->
+    <div class="controls">
+        <button id="prevBtn" class="control-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <span id="slide-counter">1 / 1</span>
+        <button id="nextBtn" class="control-btn"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Data and Engine Scripts -->
+    <script src="content.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
